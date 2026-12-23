@@ -145,7 +145,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 </p>
 
 <p align="center">
-    🤗 <a href="https://huggingface.co/qishisuren/AnyCapModel">Model Weights</a> &nbsp;|&nbsp; 📊 <a href="https://huggingface.co/datasets/qishisuren/AnyCapEval">AnyCapEval Benchmark</a> &nbsp;|&nbsp; 📝 <a href="https://arxiv.org/abs/2507.12841">Paper</a> &nbsp;|&nbsp; 📚 <a href="https://github.com/qishisuren123/AnyCap">Code</a>
+    🤗 Model Weights <i>(coming soon)</i> &nbsp;|&nbsp; 📊 <a href="https://huggingface.co/datasets/qishisuren/AnyCapEval">AnyCapEval Benchmark</a> &nbsp;|&nbsp; 📝 <a href="https://arxiv.org/abs/2507.12841">Paper</a> &nbsp;|&nbsp; 📚 <a href="https://github.com/qishisuren123/AnyCap">Code</a>
 </p>
 
 ---
@@ -164,8 +164,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [x] Paper released
 - [x] AnyCapEval benchmark available
-- [x] Pretrained model weights released
+- [ ] Pretrained model weights release (in progress)
 - [ ] Training dataset (AnyCapDataset) to be open-sourced soon
+- [ ] Verify and correct minor averaging inconsistencies (≤0.02, no effect on any reported conclusion)
 
 ---
 
@@ -189,7 +190,7 @@ pip install --editable ./
 
 ### Download Weights
 
-- [AnyCapModel weights on HuggingFace](https://huggingface.co/qishisuren/AnyCapModel)
+- AnyCapModel weights on HuggingFace — *coming soon*
 - We recommend storing the downloaded model weights in the following directory structure:
 
 ```text
