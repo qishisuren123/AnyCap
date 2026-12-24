@@ -47,7 +47,7 @@ The training data (`AnyCapDataset`) covers three modalities (audio, image, and v
 
 ### AnyCapEval (Our Benchmark)
 
-- The testing data for our custom benchmark (AnyCapEval) will also be available soon on Hugging Face (link coming soon).
+- The testing data for our custom benchmark (AnyCapEval) is available on Hugging Face: [qishisuren/AnyCapEval](https://huggingface.co/datasets/qishisuren/AnyCapEval).
 - Users must download the data and place it into the corresponding directories before running evaluations.
 
 ### Other Benchmarks
@@ -145,7 +145,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 </p>
 
 <p align="center">
-    🤗 Model Weights <i>(coming soon)</i> &nbsp;|&nbsp; 📊 <a href="https://huggingface.co/datasets/qishisuren/AnyCapEval">AnyCapEval Benchmark</a> &nbsp;|&nbsp; 📝 <a href="https://arxiv.org/abs/2507.12841">Paper</a> &nbsp;|&nbsp; 📚 <a href="https://github.com/qishisuren123/AnyCap">Code</a>
+    🤗 <a href="https://huggingface.co/qishisuren/AnyCapModel">Model Weights</a> &nbsp;|&nbsp; 📊 <a href="https://huggingface.co/datasets/qishisuren/AnyCapEval">AnyCapEval Benchmark</a> &nbsp;|&nbsp; 📝 <a href="https://arxiv.org/abs/2507.12841">Paper</a> &nbsp;|&nbsp; 📚 <a href="https://github.com/qishisuren123/AnyCap">Code</a>
 </p>
 
 ---
@@ -164,9 +164,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - [x] Paper released
 - [x] AnyCapEval benchmark available
-- [ ] Pretrained model weights release (in progress)
+- [x] Pretrained model weights released
 - [ ] Training dataset (AnyCapDataset) to be open-sourced soon
-- [ ] Verify and correct minor averaging inconsistencies (≤0.02, no effect on any reported conclusion)
 
 ---
 
@@ -190,7 +189,7 @@ pip install --editable ./
 
 ### Download Weights
 
-- AnyCapModel weights on HuggingFace — *coming soon*
+- [AnyCapModel weights on HuggingFace](https://huggingface.co/qishisuren/AnyCapModel)
 - We recommend storing the downloaded model weights in the following directory structure:
 
 ```text
